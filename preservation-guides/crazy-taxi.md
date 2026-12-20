@@ -118,6 +118,14 @@ Built from the owner's art (masters in `configs/crazy-taxi/steam-input/covers/` 
 
 The CD ships the Spanish manual `CT_PC_MG_SP.pdf` (17 pages), plus UK (19 pages), FR, GE and IT PDFs and `Readme.txt`.
 
+## Preservation links
+
+- Archive item: <https://archive.org/details/crazy-taxi-pc-preservation-pack> (live 2026-12-20 — original multi-language Rerelease ISO ZIP, this guide, Steam Input config/VDF/grid/covers, MANIFEST.md, CHECKSUMS.txt; every file verified md5 server == local).
+- Portfolio card: <https://www.anthonylzq.dev/preservation/crazy-taxi/>.
+- Public mirror: <https://github.com/AnthonyLzq/crazy-taxi-pc-preservation> (this guide, VDF, grid art, covers, configs README, CHECKSUMS, LICENSE).
+- Feature doc: `odd/tasks/crazy-taxi-pc-preservation.md`.
+- Configs: `configs/crazy-taxi/steam-input/` (VDF export, covers, grid, layout screenshot, README).
+
 ## Status
 
-Installed at `C:\Games\Crazy Taxi\` (915 files, 152.2 MB) and playable on the Ally X (owner-confirmed: "todo funcionó", controls recognized and city loads). Steam shortcut, grid art, the published Steam Input layout (workshop 3859986350) and the disc-mount entry are wired. Public preservation layer (archive.org item, mirror repo, portfolio card) pending the owner's explicit order.
+Installed at `C:\Games\Crazy Taxi\` (915 files, 152.2 MB) and playable on the Ally X (owner-confirmed: "todo funcionó", controls recognized and city loads). Steam shortcut, grid art, the published Steam Input layout (workshop 3859986350) and the disc-mount entry are wired. Public preservation layer live: Archive.org item [crazy-taxi-pc-preservation-pack](https://archive.org/details/crazy-taxi-pc-preservation-pack), GitHub repo [crazy-taxi-pc-preservation](https://github.com/AnthonyLzq/crazy-taxi-pc-preservation), portfolio card [crazy-taxi](https://www.anthonylzq.dev/preservation/crazy-taxi/).
